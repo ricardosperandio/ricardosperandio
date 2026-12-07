@@ -2,94 +2,45 @@
 
 **`Game Developer • Software Engineering Student`**
 
-Me chamo Ricardo Sperandio, sou desenvolvedor de jogos e apaixonado por tecnologia, programação e criação de experiências interativas. Atualmente estudo Engenharia de Software e venho desenvolvendo projetos voltados para games, sistemas e automações.
-
-
----
-
-### 💻🖱️ Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="Unity"
-    title="Unity" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="C#"
-    title="C#" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git"
-    title="Git" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="GitHub"
-    title="GitHub" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript"
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS"
-    title="CSS" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" 
-/>
-
-<br/>
-<br/>
+Hi, I'm Ricardo Sperandio! I'm a game developer passionate about technology, programming, and crafting interactive experiences. Currently studying Software Engineering, I focus on developing projects related to games, systems, and automation.
 
 ---
 
-### 🚀 Áreas de Interesse
+### 💻🖱️ Languages & Technologies
 
-- 🎮 Desenvolvimento de Jogos
-- 🧠 Inteligência Artificial para NPCs
-- ⚡ Automação de Sistemas
-- 🌐 Desenvolvimento Web
-- 📦 Arquitetura de Software
+<p align="left">
+  <img alt="Unity" title="Unity" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" />&nbsp;&nbsp;
+  <img alt="C#" title="C#" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />&nbsp;&nbsp;
+  <img alt="Python" title="Python" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;&nbsp;
+  <img alt="Java" title="Java" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;&nbsp;
+  <img alt="JavaScript" title="JavaScript" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
+  <img alt="HTML5" title="HTML5" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />&nbsp;&nbsp;
+  <img alt="CSS3" title="CSS3" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />&nbsp;&nbsp;
+  <img alt="Git" title="Git" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</p>
+
+---
+
+### 🚀 Areas of Interest
+
+- 🎮 Game Development
+- 🧠 NPC Artificial Intelligence & Generative AI
+- ⚡ Systems Automation
+- 🌐 Web Development
+- 📦 Software Architecture
 - 🕹️ Game Design
 
 ---
-## 🎮 Projetos
+
+## 🎮 Featured Projects
 
 ### 🕹️ Spamnic!
-Projeto de jogo desenvolvido na Unity com foco em gameplay, mecânicas interativas e experiência do jogador.
+Game project developed in Unity focusing on gameplay, interactive mechanics, and player experience.
 
-🔗 Repositório:  
-[👉 Clique para acessar](https://github.com/ricardosperandio/Spamnic)
+🔗 **Repository:** [Click here to access](https://github.com/ricardosperandio/Spamnic)
+
 <p align="center">
-  <img src="./imagegame.png" width="1920"/>
+  <img src="./imagegame.png" width="100%" alt="Spamnic Gameplay"/>
 </p>
----
 
+---
